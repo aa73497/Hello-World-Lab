@@ -8,3 +8,7 @@
 TEST_CASE( "it returns Hello World" ) {
     REQUIRE( hello() == "Hello World!" );
 }
+
+TEST_CASE( "Testing 1 2 3..." ) {
+    REQUIRE( hello() == "Hello World!");
+}
